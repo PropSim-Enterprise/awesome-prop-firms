@@ -209,6 +209,7 @@ Discount codes change often. Check a code's terms on the firm's own checkout bef
 - [Babypips Position Size Calculator](https://www.babypips.com/tools/position-size-calculator) - Calculator for position size from account balance, risk percentage and stop-loss distance.
 - [Forex Factory Calendar](https://www.forexfactory.com/calendar) - Forex-focused economic calendar of scheduled market-moving events, for planning around news-trading rules.
 - [Maximum drawdown on Investopedia](https://www.investopedia.com/terms/m/maximum-drawdown-mdd.asp) - Explainer of maximum drawdown and how it is calculated.
+- [PropPass](https://admvinn.github.io/proppass/) - Monte Carlo simulator that estimates the probability of passing a prop firm challenge from the firm's rules and the trader's win rate, payoff and risk per trade.
 
 ### Journals and analytics
 
