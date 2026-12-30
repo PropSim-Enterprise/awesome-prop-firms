@@ -78,6 +78,7 @@ The platforms traders use to trade their evaluation and funded accounts.
 - [MetaApi](https://metaapi.cloud/) - Cloud REST and WebSocket API for MetaTrader 4 and 5 accounts, with a copy-trading API.
 - [MetaTrader 5 Python integration](https://www.mql5.com/en/docs/python_metatrader5) - Official reference for the MetaTrader5 Python package, which exchanges data and trade requests with a running MT5 terminal.
 - [MQL5 Reference](https://www.mql5.com/en/docs) - Official documentation for MQL5, the language for MetaTrader 5 indicators, expert advisors and scripts.
+- [TPcopier](https://tpcopier.com/) - Cloud trade copier with an API for MT4 and MT5 accounts, which also takes Telegram signals and TradingView alerts as the source.
 
 ### Liquidity bridges
 
